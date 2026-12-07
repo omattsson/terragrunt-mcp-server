@@ -50,7 +50,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "diff": "^9.0.0",
-    "lru-cache": "^11.2.2",
+    "lru-cache": "^11.5.4",
     "mustache": "^4.2.0",
     "zod": "^4.6.7"
   },
