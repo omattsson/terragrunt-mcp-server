@@ -48,9 +48,9 @@
     "docker:compose:logs": "docker-compose logs -f"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "diff": "^9.0.0",
-    "lru-cache": "^11.2.2",
+    "lru-cache": "^11.6.2",
     "mustache": "^4.2.0",
     "zod": "^4.6.7"
   },
